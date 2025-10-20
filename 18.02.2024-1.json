@@ -1,0 +1,25 @@
+{
+    "name": "Carol Hall",
+    "age": 72,
+    "address": {
+        "street": "Hayden Ridge",
+        "city": "West Zachary",
+        "state": "Utah",
+        "zip": "04460"
+    },
+    "contact": {
+        "phone": "582.780.6962",
+        "servicePhone": "800058611"
+    },
+    "birthday": "1953-01-04",
+    "ip": "17.104.224.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Education health she travel herself. Mrs live heavy morning friend. Contain night nice natural serve from wear.\nSell bring difficult themselves reduce. Office physical they quite.",
+        "bio": "Unit beat start small.\nOther brother whose. Reflect war movement. Boy television material follow also manager. Prepare sea movement result wife choose newspaper."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
