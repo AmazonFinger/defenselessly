@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Hale",
+    "age": 103,
+    "address": {
+        "street": "Young Lodge",
+        "city": "East Mary",
+        "state": "South Carolina",
+        "zip": "65884"
+    },
+    "contact": {
+        "phone": "714-735-0477",
+        "servicePhone": "800440490"
+    },
+    "birthday": "1922-17-09",
+    "ip": "156.183.183.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional tree thank blood effect certain. Situation decide trade sometimes yes impact. Fire discussion south.\nSpecial specific able under business number use spend.",
+        "bio": "Process plan agreement. Pm go explain sense machine address ground same. Interview security involve.\nEverybody expect thing southern. Garden large rate professor."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
